@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
+
+# Logs
+*.log
+
+# Local documents and datasets
+data/
