@@ -37,7 +37,8 @@ def search_chunks(
     index,
     query_embedding: np.ndarray,
     chunks: list[dict],
-    top_k: int = 3
+    top_k: int = 3,
+    min_similarity: float = 0.2
 ) -> list[dict]:
     """
     Retrieve the top-K most similar document chunks.
@@ -80,7 +81,8 @@ def search_chunks(
 
         if position == -1:
             continue
-
+        if score < min_similarity:
+            continue
         chunk = chunks[int(position)]
 
         results.append({

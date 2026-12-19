@@ -1,19 +1,33 @@
-# Virtual environments
+
+# Python virtual environments
 .venv/
 venv/
+env/
 
-# Python cache
+# Python cache files
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Environment variables
+# Environment variables and API secrets
 .env
+.env.*
+!.env.example
 
-# Editor settings
+# IDE settings
 .vscode/
 
 # Logs
 *.log
 
-# Local documents and datasets
+# Local document data
 data/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
